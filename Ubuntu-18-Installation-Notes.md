@@ -1,6 +1,6 @@
 For some reason the default Ubuntu 18 `/etc/apt/sources.list` is missing the sources required to install some of the packages such as unrar and 7z. To resolve this issue we replaced our `/etc/apt/sources.list` which the following content and then `sudo apt-get update` before running the ACE installation scripts.
 
-`
+<pre>
 #deb cdrom:[Ubuntu 18.04 LTS _Bionic Beaver_ - Release amd64 (20180426)]/ bionic main restricted
  
 # See http://help.ubuntu.com/community/UpgradeNotes for how to upgrade to
@@ -55,4 +55,4 @@ deb http://security.ubuntu.com/ubuntu bionic-security universe
 # deb-src http://security.ubuntu.com/ubuntu bionic-security universe
 deb http://security.ubuntu.com/ubuntu bionic-security multiverse
 # deb-src http://security.ubuntu.com/ubuntu bionic-security multiverse
-`
+</pre>
